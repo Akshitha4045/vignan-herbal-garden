@@ -1,0 +1,219 @@
+[
+  {
+    "titleforRouting" :"leucaena-leucocephala",
+    "title": "LEUCAENA LEUCOCEPHALA",
+    "imageSrc": "/src/assets/LEUCAENA LEUCOCEPHALA.jpg",
+    "Introduction": "Leucaena leucocephala, commonly known as lead tree or white popinac, is a fast-growing, nitrogen-fixing tree species native to Central and South America. It has spread across tropical and subtropical regions due to its versatility and rapid growth. The plant is widely used for agroforestry, fodder, fuelwood, soil improvement, and erosion control."
+  },
+  {
+    "titleforRouting" :"BALUBITA BLACKBERRY",
+    "title":"BALUBITA BLACKBERRY",
+    "imageSrc":"/src/assets/BALUBITA BLACKBERRY.jpg",
+    "Introduction":"Blackberry is a perennial shrub with trailing or erect branches, commonly found in temperate regions. The plant produces dark purple to black aggregate fruits known as blackberries, which are prized for their sweet and slightly tart taste.This plant thrives in temperate and subtropical climates, often found in forests, hedgerows, and cultivated farms."
+  },
+  {
+    "titleforRouting" :"aloevera",
+    "title":"aloevera",
+    "imageSrc":"/src/assets/ALOEVERA.jpg",
+    "Introduction":"Aloe Vera is a succulent plant species known for its medicinal and cosmetic uses. Native to the Arabian Peninsula, it thrives in tropical and subtropical climates around the world. The plant has fleshy, green to grey-green leaves, with serrated edges and a gel-like substance inside. Aloe Vera has been used for thousands of years in various traditional medicine systems for its healing properties."
+  },
+  {
+    "titleforRouting" :"Alstonia scholaris",
+    "title":"alstonia scholaris",
+    "imageSrc": "src/assets/ALSTONIA_SCHOLARIS.jpg",
+    "Introduction":"Alstonia scholaris is an evergreen tropical tree native to South and Southeast Asia, including India, Sri Lanka, and Indonesia. It is a tall tree that can grow up to 40 meters in height and is commonly found in forests and as an ornamental tree in urban areas. The plant is recognized for its fragrant, white flowers and its milky latex sap.V"
+  },
+  {
+    "titleforRouting" :"Antiaris",
+    "title":"Antiaris",
+    "imageSrc":"/src/assets/ANTIARIS.jpg",
+    "Introduction":"Antiaris toxicaria is a large deciduous tree native to tropical regions of Asia, Africa, and the Pacific Islands. It is renowned for its potent latex, historically used as an arrow poison for hunting and warfare. The tree can reach heights of 30-40 meters and has broad, ovate leaves. The wood of Antiaris is light and durable, used in construction and making traditional crafts."
+  },
+  {
+    "titleforRouting" :"Dendropanax Morbiferus",
+    "title":"Dendropanax Morbieferus",
+    "imageSrc":"/src/assets/DENDROPANAX MORBIFERUS.jpg",
+    "Introduction":"Dendropanax morbiferus is a medicinal plant native to South Korea, commonly known as the Hwangchil tree. It has been traditionally used in Korean herbal medicine for its various therapeutic properties. The plant is valued for its rich content of bioactive compounds, including flavonoids and saponins, which contribute to its health benefits."
+  },
+  {
+    "titleforRouting" :"Golden Pothos",
+    "title":"Golden Pothos",
+    "imageSrc":"/src/assets/GOLDEN POTHOS.jpg",
+    "Introduction":"Golden Pothos, also known as Devil's Ivy, is a popular houseplant known for its resilience and ability to thrive in various indoor conditions. Native to Southeast Asia and the Solomon Islands, this plant is recognized for its attractive, heart-shaped, green leaves with yellow variegation. It is an epiphytic vine, capable of growing up trees in the wild or trailing from hanging baskets indoors."
+    },
+  {
+    "titleforRouting" :"Mukia Maderaspatana",
+    "title":"Mukia Maderaspatana",
+    "imageSrc":"/src/assets/MUKIA MADERASPATANA.jpg",
+    "Introduction":"Mukia maderaspatana, commonly known as Indian Medicinal Cucumber, is a prostrate or climbing annual herb in the Cucurbitaceae family. It is found in tropical and subtropical regions of Asia, including India, Sri Lanka, and Southeast Asia, extending to parts of Africa and Australia. The plant features bristly hairs, small pale yellow flowers, and small, striped green berries that turn reddish upon ripening."
+    },
+  {
+    
+    "titleforRouting" :"Ranapala",
+    "title" :"Ranapala",
+    "imageSrc" :"/src/assets/RANAPALA.jpg",
+    "Introduction" :"Kalanchoe pinnata, widely known as Ranapala in India, is a succulent plant native to Madagascar but now found in many tropical and subtropical regions. It is known for its unique ability to propagate through its leaves, where small plantlets form along the leaf edges and drop off to grow as new plants."
+    },
+  {
+    "titleforRouting" :"White-Sapote",
+    "title":"White-Sapote",
+    "imageSrc":"/src/assets/WHITE SAPOTE.jpg",
+    "Introduction":"The White Sapote, scientifically known as Casimiroa edulis, is a subtropical fruit tree belonging to the Rutaceae family. Native to Central America and Mexico, it is sometimes referred to as the Mexican apple. It has become popular in regions like Florida and California due to its creamy, custard-like fruit that offers a sweet, delicate flavor similar to a blend of banana and peach."
+    },
+    {
+    "titleforRouting" :"Camellia Chrysantha",
+    "title" :"Camellia Chrysantha",
+    "imageSrc" :"/src/assets/CAMELLIA CHRYSANTHA.jpg",
+    "Introduction":"Camellia chrysantha, also called the Golden Camellia or Yellow Camellia, is native to parts of southern China and northern Vietnam. It has gained popularity worldwide due to its unique flower color and ornamental value. The plant is considered a treasure in camellia breeding, particularly admired for its stunning yellow blossoms and its applications in traditional medicine."
+    },
+    {
+      "titleforRouting" :"Pajanelia",
+      "title" :"Pajanelia",
+      "imageSrc" :"/src/assets/PAJANELIA.jpg",
+      "Introduction" :"Pajanelia longifolia is a fast-growing, deciduous tree native to parts of South and Southeast Asia, especially India, Sri Lanka, and Myanmar. It is known for its large, glossy leaves and clusters of striking purple or lavender trumpet-shaped flowers, which make it a visually appealing ornamental tree."
+    },
+    {
+      "titleforRouting" :"Pongamia pinnata",
+      "title" :"Pongamia pinnata",
+      "imageSrc":"/src/assets/PONGAMIA PINNATA.jpg",
+      "Introduction":"Pongamia pinnata is a tropical and subtropical tree native to India and Southeast Asia. It is a hardy, fast-growing tree with medicinal, agricultural, and environmental applications. The tree has a long history of use in traditional medicine, especially in Ayurvedic and Unani practices."
+    },
+    {
+      "titleforRouting" :"Rosa Villosa",
+      "title" :"Rosa Villosa",
+      "imageSrc" :"/src/assets/ROSA VILLOSA.jpg",
+      "Introduction" :"Rosa villosa, commonly known as the Apple Rose, belongs to the Rosaceae family. It is native to Europe and Asia and is well known for its medicinal benefits and ornamental value. This species is typically grown as a shrub or small tree, reaching a height of about 1.8 meters. Its flowers are fragrant and attractive, often appearing in shades of pink to white, which helps attract pollinators like bees and butterflies."
+    },
+    {
+      "titleforRouting" :"Lemongrass",
+      "title" :"Lemongrass",
+      "imageSrc" :"/src/assets/LEMONGRASS.jpg",
+      "Introduction" :"Lemongrass, a tropical herb with a refreshing citrusy aroma, is native to Southeast Asia. It's widely used in Asian cuisine, particularly in Thai and Vietnamese dishes. Beyond its culinary applications, lemongrass offers a range of medicinal benefits, making it a popular ingredient in herbal remedies and aromatherapy."
+    },
+    {
+      "titleforRouting" :"Rosa Canina",
+      "title" :"Rosa Canina",
+      "imageSrc" :"/src/assets/ROSA CANINA.jpg",
+      "Introduction" :"Rosa canina, is a wild rose species native to Europe, North Africa, and Western Asia. Renowned for its vibrant pink flowers and distinctive fruits, known as rose hips, this plant has been used for centuries in traditional medicine and culinary applications."
+    },
+    {
+      "titleforRouting" :"Murraya Paniculata",
+      "title" :"Murraya Paniculata",
+      "imageSrc" :"/src/assets/MURRAYA PANICULATA.jpg",
+      "Introduction" :"Murraya paniculata is a beautiful evergreen shrub or small tree, renowned for its fragrant white flowers and glossy green leaves. Native to Southeast Asia, it has been cultivated for centuries due to its ornamental value and medicinal properties."
+    },
+    {
+      "titleforRouting" :"Insulin",
+      "title" :"Insulin",
+      "imageSrc" :"/src/assets/INSULIN.jpg",
+      "Introduction" :"The Insulin Plant is a medicinal plant known for its potential to support diabetes management. It is renowned for its therapeutic properties that are believed to help regulate blood sugar levels. The plant has been used traditionally in herbal medicine, particularly in South and Southeast Asia, for its role in managing diabetes."
+    },
+    {
+      "titleforRouting" :"Baugainvillea Glabra",
+      "title" :"Baugainvillea Glabra",
+      "imageSrc" :"/src/assets/BAUGAINVILLEA GLABRA.jpg",
+      "Introduction" :"Bougainvillea glabra is a popular ornamental plant known for its vibrant, colorful bracts that resemble flowers. Native to South America, it has been widely cultivated in tropical and subtropical regions around the world."
+    },
+    {
+      "titleforRouting" :"Turmeric",
+      "title" :"Turmeric",
+      "imageSrc" :"/src/assets/turmeric.jpg",
+      "Introduction" :"Turmeric, a rhizomatous herbaceous perennial plant, is native to South Asia. It is primarily cultivated for its rhizomes, which are used as a spice and a medicinal herb. Turmeric's vibrant yellow color comes from curcumin, a compound with potent antioxidant and anti-inflammatory properties."
+    },
+    {
+      "titleforRouting" :"Banana",
+      "title" :"Banana",
+      "imageSrc" :"/src/assets/BANANA.jpg",
+      "Introduction" :"Bananas are tropical fruit-bearing plants native to Southeast Asia and are now widely cultivated in many regions of the world. The banana plant is known for its large leaves and tall pseudostem, which can reach up to 30 feet in height. The plant produces elongated fruits that are a staple food in many countries. Bananas are rich in essential nutrients and are grown in more than 135 countries globally, with India and China being the largest producers."
+    },
+    {
+      "titleforRouting" :"Snake Plant",
+      "title" :"Snake Plant",
+      "imageSrc" :"/src/assets/snake plant.jpg",
+      "Introduction" :"The snake plant, also known for its resilient nature, is a popular houseplant native to West Africa. Its tall, upright leaves are typically dark green with lighter green or yellow variegated patterns, resembling a snake's skin. The snake plant is famous for being easy to care for, making it a favorite for both novice and experienced plant owners. It is also valued for its air-purifying properties, as it can help improve indoor air quality."
+    },
+    {
+      "titleforRouting" :"Neem",
+      "title" :"Neem",
+      "imageSrc" :"/src/assets/NEEM.jpg",
+      "Introduction" :"The neem tree is native to the Indian subcontinent and has been a part of traditional medicine and cultural practices for thousands of years. It is an evergreen tree known for its fast growth and wide range of uses. Neem is highly regarded for its medicinal, agricultural, and environmental benefits. The tree can grow up to 15-20 meters tall and is known for its dense canopy of leaves, which are rich in bioactive compounds."
+    },
+    {
+      "titleforRouting" :"Canna Lily",
+      "title" :"Canna Lily",
+      "imageSrc" :"/src/assets/Canna lily.jpg",
+      "Introduction" :"Canna lilies are tropical, flowering plants known for their large, lush foliage and vibrant blooms in shades of red, orange, yellow, and pink. Although they’re called “lilies,” they are not true lilies. Originating in Central and South America, canna lilies are now widely cultivated around the world as ornamental plants. They are beloved for their dramatic appearance and ability to add a tropical touch to gardens and landscapes."
+    },
+    {
+       "titleforRouting" :"Cissus",
+       "title" :"Cissus",
+       "imageSrc" :"/src/assets/cissus.jpg",
+       "Introduction" :"Cissus is a genus of approximately 350 species of perennial, climbing vines and shrubs in the grape family, Vitaceae. Cissus species are native to tropical and subtropical regions worldwide and are popular as both ornamental plants and in traditional medicine. One of the most well-known species, Cissus quadrangularis, is used in Ayurveda and other traditional healing systems for its purported health benefits."
+    },
+    {
+      "titleforRouting" :"Allamanda Blanchetti",
+      "title" :"Allamanda Blanchetti",
+      "imageSrc" :"/src/assets/Allamanda blanchetii.jpg",
+      "Introduction" :"Allamanda blanchetii, or Purple Allamanda, is a perennial flowering plant native to South and Central America. It is loved for its stunning purple to pink trumpet-shaped flowers and lush green foliage. This plant is part of the Apocynaceae family, like other Allamanda species. Known for its tropical aesthetic, Allamanda blanchetii is commonly grown as an ornamental plant in warm climates and is often used in garden borders or as a climbing shrub along trellises."
+    },
+    {
+      "titleforRouting" :"Rose",
+      "title" :"Rose",
+      "imageSrc" :"/src/assets/rose.jpg",
+      "Introduction" :"Roses are flowering shrubs from the Rosa genus, native to Asia, Europe, North America, and Northwest Africa. Known for their beautiful and fragrant blooms, roses come in many colors, shapes, and sizes. They have significant historical, cultural, and symbolic value across the world, representing love, beauty, and passion. Roses are also used in culinary applications, cosmetics, and traditional medicine, making them one of the most versatile and cherished plants."
+    },
+    {
+      "titleforRouting" :"Hibiscus",
+      "title" :"Hibiscus",
+      "imageSrc" :"/src/assets/Hibiscus.jpg",
+      "Introduction" :"Hibiscus is a flowering plant genus in the mallow family, Malvaceae. Known for its large, colorful flowers, hibiscus plants are widely grown in tropical and subtropical regions around the world. Hibiscus rosa-sinensis, commonly known as the Chinese hibiscus, is popular as an ornamental garden plant, while Hibiscus sabdariffa, or Roselle, is valued for its edible calyces, which are used in herbal teas, food products, and traditional medicine."
+    },
+    {
+      "titleforRouting" :"Malabar Spinach",
+      "title" :"Malabar Spinach",
+      "imageSrc" :"/src/assets/malabar spinach.jpg",
+      "Introduction" :"Malabar spinach is a fast-growing, climbing vine from the Basellaceae family, native to tropical regions of Asia and Africa. Although not a true spinach, it has similar culinary applications. Malabar spinach is widely grown in Southeast Asia, India, and parts of Africa, and its thick, glossy leaves add a unique texture to dishes. Known for its nutritional value, this leafy vegetable is rich in vitamins, minerals, and antioxidants."
+    },
+    {
+      "titleforRouting" :"Pencil Cactus",
+      "title" :"Pencil Cactus",
+      "imageSrc" :"/src/assets/pencil cactus.jpg",
+      "Introduction" :"Pencil cactus is a succulent shrub from the Euphorbiaceae family, native to Africa and India. It is widely recognized for its pencil-thin, cylindrical, green stems, which often turn reddish in bright sunlight, especially in the Firestick variety. Known for its striking appearance and low water needs, pencil cactus is a popular choice for xeriscaping and as an indoor houseplant."
+    },
+    {
+      "titleforRouting":"ashwagandha",
+      "title":"ashwagandha",
+      "imageSrc":"/src/assets/ashwagandha2.jpg",
+      "Introduction":"Ashwagandha is a traditional medicinal herb widely used in Ayurveda for its adaptogenic and rejuvenating properties. It is native to India, North Africa, and parts of the Middle East. The plant is a small shrub with yellow flowers, and its roots are primarily used for medicinal purposes.Ashwagandha may help in managing stress, improving endurance, and supporting cognitive health."
+    },
+    {
+      "titleforRouting":"addasaramu",
+      "title":"addasaramu",
+      "imageSrc":"/src/assets/addasaramu2.jpg",
+      "Introduction":"Adhatoda vasica is a well-known medicinal plant native to India and Southeast Asia, widely used in traditional Ayurvedic, Unani, and Siddha medicine. It is an evergreen shrub with elongated leaves that contain powerful bioactive compounds, primarily vasicine, which contribute to its therapeutic effects. The plant has been historically valued for its role in treating respiratory conditions and other health ailments."
+    },
+    {
+      "titleforRouting":"asthmatica",
+      "title":"asthmatica",
+      "imageSrc":"/src/assets/asthmatica.jpg",
+      "Introduction":"Tylophora asthmatica is a medicinal plant widely used in traditional Ayurvedic and Siddha medicine for treating respiratory disorders. It is a perennial climbing plant found mainly in India, Sri Lanka, and other tropical regions. The plant is characterized by its slender, twining stems, oval-shaped leaves, and small purplish-green flowers. It has been historically valued for its strong therapeutic properties, particularly in treating asthma, bronchitis, and allergic conditions."
+    },
+    {
+      "titleforRouting":"white malabar spinach",
+      "title":"white malabar spinach",
+      "imageSrc":"/src/assets/white malbar.jpg",
+      "Introduction":"White Bachali, a variant of Basella alba, is a fast-growing, perennial vine commonly found in tropical and subtropical regions. Unlike the more common red-stemmed variety (Basella rubra), White Bachali has green stems and leaves. It is widely cultivated as a leafy vegetable and is known for its rich nutritional value. The plant thrives in warm, humid conditions and is commonly grown in home gardens and farms as an easy-to-cultivate leafy green."
+    },
+    {
+      "titleforRouting":"Mirabilis jalapa",
+    "title":"Mirabilis jalapa",
+    "imageSrc":"/src/assets/jalapa.jpg",
+    "Introduction":"Mirabilis jalapa, commonly known as the Four O’Clock Flower, is a perennial flowering plant native to tropical and subtropical regions of the Americas. It is widely cultivated as an ornamental plant due to its vibrant flowers, which bloom in the late afternoon and remain open until the next morning. The plant is known for its unique characteristic of bearing flowers of different colors on the same plant, making it highly attractive in gardens."
+    },
+    {
+      "titleforRouting":"Ceylon Leadwort",
+      "title":"Ceylon Leadwort",
+      "imageSrc":"/src/assets/chitrak.jpg",
+      "Introduction":"Plumbago zeylanica is a medicinal plant widely used in Ayurveda, Unani, and traditional medicine systems. Native to tropical and subtropical regions, it is a fast-growing, perennial herb or shrub with small white flowers. The plant is well known for its potent medicinal properties, especially in treating digestive disorders, skin diseases, and inflammation."
+    }
+]
